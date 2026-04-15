@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">CookBookWear</string>
+    <string name="borsch_ingredients">Основные ингредиенты (на 3-4 литра):\n
+• Мясо: 400–600 г говядины (грудинка, ребра) или свинины.\n
+Овощи:\n
+• Свёкла: 2 шт. (средних)\n
+• Капуста белокочанная: 200–300 г\n
+• Картофель: 3-4 шт.\n
+• Морковь: 1 шт.\n
+• Лук репчатый: 1-2 шт.\n
+• Чеснок: 1-2 зубчика\n
+Заправка и вкус:\n
+• Томатная паста: 2 ст. л.\n
+• Уксус 9% или лимонный сок: 1 ст. л. (для сохранения цвета свеклы)\n
+• Сахар: 1 ч. л. (для баланса вкуса)\n
+• Соль, лавровый лист, черный перец: по вкусу\n
+Для подачи: Сметана, свежая зелень (укроп, петрушка)</string>
+    <!--
+    This string is used for square devices and overridden by hello_world in
+    values-round/strings.xml for round devices.
+    -->
+    <string name="hello_world">From the Square world,\nHello, %1$s!</string>
+</resources>

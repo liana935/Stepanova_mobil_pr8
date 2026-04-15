@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ==================== ЭКРАН 1 (Главный) ==================== -->
+    <!-- Размеры экрана -->
+    <dimen name="screen_width">162dp</dimen>
+    <dimen name="screen_height">197dp</dimen>
+
+    <!-- Заголовок CookBook -->
+    <dimen name="cookbook_width">118dp</dimen>
+    <dimen name="cookbook_height">35dp</dimen>
+    <dimen name="cookbook_text_size">24sp</dimen>
+    <dimen name="cookbook_top">83dp</dimen>
+    <dimen name="cookbook_left">27dp</dimen>
+
+    <!-- Кнопка Next -->
+    <dimen name="next_button_width">47dp</dimen>
+    <dimen name="next_button_height">35dp</dimen>
+    <dimen name="next_text_size">24sp</dimen>
+    <dimen name="next_top">133dp</dimen>
+    <dimen name="next_left">58dp</dimen>
+
+    <!-- Фон кнопки Next -->
+    <dimen name="next_bg_width">162dp</dimen>
+    <dimen name="next_bg_height">38dp</dimen>
+    <dimen name="next_bg_radius">19dp</dimen>
+    <dimen name="next_bg_top">131dp</dimen>
+
+    <!-- ==================== ЭКРАН 2 (Список рецептов) ==================== -->
+    <!-- Заголовок Borsch -->
+    <dimen name="borsch_width">69dp</dimen>
+    <dimen name="borsch_height">35dp</dimen>
+    <dimen name="borsch_size">24sp</dimen>
+    <dimen name="borsch_top">33dp</dimen>
+    <dimen name="borsch_left">58dp</dimen>
+
+    <!-- Фон Borsch -->
+    <dimen name="borsch_bg_width">162dp</dimen>
+    <dimen name="borsch_bg_height">39dp</dimen>
+    <dimen name="borsch_bg_top">20dp</dimen>
+
+    <!-- Caesar -->
+    <dimen name="caesar_width">70dp</dimen>
+    <dimen name="caesar_height">35dp</dimen>
+    <dimen name="caesar_size">24sp</dimen>
+    <dimen name="caesar_top">66dp</dimen>
+    <dimen name="caesar_left">47dp</dimen>
+
+    <!-- Фон Caesar -->
+    <dimen name="caesar_bg_width">162dp</dimen>
+    <dimen name="caesar_bg_height">39dp</dimen>
+    <dimen name="caesar_bg_top">63dp</dimen>
+
+    <!-- Cake -->
+    <dimen name="cake_width">69dp</dimen>
+    <dimen name="cake_height">35dp</dimen>
+    <dimen name="cake_size">24sp</dimen>
+    <dimen name="cake_top">109dp</dimen>
+    <dimen name="cake_left">58dp</dimen>
+
+    <!-- Фон Cake -->
+    <dimen name="cake_bg_width">162dp</dimen>
+    <dimen name="cake_bg_height">39dp</dimen>
+    <dimen name="cake_bg_top">106dp</dimen>
+
+    <!-- Paste -->
+    <dimen name="paste_width">52dp</dimen>
+    <dimen name="paste_height">35dp</dimen>
+    <dimen name="paste_size">24sp</dimen>
+    <dimen name="paste_top">152dp</dimen>
+    <dimen name="paste_left">47dp</dimen>
+
+    <!-- Фон Paste -->
+    <dimen name="paste_bg_width">162dp</dimen>
+    <dimen name="paste_bg_height">39dp</dimen>
+    <dimen name="paste_bg_top">149dp</dimen>
+
+    <!-- Coffee -->
+    <dimen name="coffee_width">68dp</dimen>
+    <dimen name="coffee_height">35dp</dimen>
+    <dimen name="coffee_size">24sp</dimen>
+    <dimen name="coffee_top">195dp</dimen>
+    <dimen name="coffee_left">47dp</dimen>
+
+    <!-- Фон Coffee -->
+    <dimen name="coffee_bg_width">162dp</dimen>
+    <dimen name="coffee_bg_height">39dp</dimen>
+    <dimen name="coffee_bg_top">192dp</dimen>
+
+    <!-- Milkshake -->
+    <dimen name="milkshake_width">99dp</dimen>
+    <dimen name="milkshake_height">35dp</dimen>
+    <dimen name="milkshake_size">24sp</dimen>
+    <dimen name="milkshake_top">238dp</dimen>
+    <dimen name="milkshake_left">47dp</dimen>
+
+    <!-- Фон Milkshake -->
+    <dimen name="milkshake_bg_width">162dp</dimen>
+    <dimen name="milkshake_bg_height">39dp</dimen>
+    <dimen name="milkshake_bg_top">235dp</dimen>
+
+    <!-- ==================== ЭКРАН 3 (Ингредиенты) ==================== -->
+    <!-- Текст рецепта -->
+    <dimen name="ingredients_width">136dp</dimen>
+    <dimen name="ingredients_height">646dp</dimen>
+    <dimen name="ingredients_size">12sp</dimen>
+    <dimen name="ingredients_top">170dp</dimen>
+    <dimen name="ingredients_left">7dp</dimen>
+
+    <!-- ==================== ИКОНКИ ==================== -->
+    <dimen name="food_icon_width">15dp</dimen>
+    <dimen name="food_icon_height">15dp</dimen>
+
+    <!-- Стрелка назад -->
+    <dimen name="back_arrow_size">17dp</dimen>
+    <dimen name="back_arrow_thickness">2dp</dimen>
+    <dimen name="back_arrow_margin_top">11dp</dimen>
+    <dimen name="back_arrow_margin_start">9dp</dimen>
+    <dimen name="back_arrow_touch_size">24dp</dimen>
+</resources>
